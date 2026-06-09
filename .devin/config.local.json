@@ -1,0 +1,14 @@
+{
+  "permissions": {
+    "allow": [
+      "Exec(ls)",
+      "Exec(Get-ChildItem)",
+      "Exec(dir)",
+      "Exec(mkdir agents)",
+      "Exec(mkdir config)",
+      "Exec(mkdir data)",
+      "Exec(python)",
+      "Exec(mkdir)"
+    ]
+  }
+}
